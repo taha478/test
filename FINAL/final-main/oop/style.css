@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+#btns{
+    display: block;
+    padding: 15px 30px;
+    width: 100px;
+    display: flex;
+}
+#btns a{
+    text-decoration: none;
+    text-align: center;
+}
+#w3{
+    display: block;
+    font-size: 18px;
+    text-decoration: none;
+    color: rgb(87, 87, 87);
+    margin-left: -12PX;
+    margin-right: -25px;
+    box-shadow: #747474;
+}
+#w3:hover{
+background-color: #a5a5a5;
+}
+#new-m{
+    border-radius: 0%;
+    border-color: grey;
+    width: 113%;
+    margin-left: -13px;
+    padding-right: 11.3rem;
+    background-color:#747474 ;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    margin-bottom: -1px;
+    padding-left: 15px;
+}
+#new-m:hover{
+background-color: black;
+}
+#i{
+    padding-left: 10px;
+}
+#accordionExample{
+    margin-left: -20px;
+    margin-right: -24px;
+}
+#logo-i{
+    margin-right: 16px;
+    padding-left: 4px;
+}
+#inbox3{
+    background-color:#f44336;
+    color: white;
+    margin-left: 2px;
+    border-radius: none;
+    padding: 18px;
+}
+#inbox3:hover{
+background-color:rgb(196, 196, 196) ;
+color: black;
+}
+#div1{
+    width: 12%;
+    border-radius: 10%;
+    margin-left: 20px;
+    
+}
+#div2{
+    width: 12%;
+    border-radius: 10%;
+    margin-left: 20px;
+}
+#div3{
+    width: 12%;
+    border-radius: 10%;
+    margin-left: 20px;
+}
+#person1{
+    color: #000000;
+    font-size: 18px;
+    text-decoration: none;
+    margin-left: 11px;
+}
+#person2{
+    color: #696969;
+    font-size: 18px;
+    text-decoration: none;
+    margin-left: 11px;
+}
+#person3{
+    color: #696969;
+    font-size: 18px;
+    text-decoration: none;
+    margin-left: 11px;
+    
+}
+#h6{
+    margin-left: 20px;
+    margin-top: 10px;
+}
+#ppearson1{
+    margin-left: 20px;
+    margin-top: 15px;
+}
+#subject{
+    padding-left: 20px;
+    margin-top: -25px;
+    color: gray;
+}
+#icon{
+    padding-left: 20px;
+}
+#sep,#icon{
+    font-size: 20px;
+}
+#Reply{
+    margin-left: 20px;
+    display: flex;
+    color: black;
+    padding-right: 20px;
+}
+#Forward{
+    margin-left: 20px;
+    display: flex;
+    color: black;
+    padding-right: 20px;
+}
+#Reply:hover{
+    background-color: rgb(233, 233, 233);
+}
+#Forward:hover{
+    background-color: rgb(233, 233, 233);
+    
+}
+#mail2{
+    background-color: #f44336;
+}
+#exampleModalLabel{
+    color: white;
+}
+#save1{
+    background-color: #f44336;
+}
+#sent1{
+    padding: 20px;
+    margin-left: -12px;
+    margin-right: -23px;
+}
+#sent2{
+padding: 20px;
+
+    margin-left: -12px;
+    margin-right: -23px;
+}
+#sent3{
+padding: 20px;
+    margin-left: -12px;
+    margin-right: -23px;
+}
+#i-1,#i-2,#i-3{
+    padding-right: 15px;
+}
+#sent1:hover{
+    background-color: rgb(187, 187, 187);
+}
+#sent2:hover{
+    background-color: rgb(187, 187, 187);
+}
+#sent3:hover{
+    background-color: rgb(187, 187, 187);
+}
+#mailbody1,#mailbody2,#mailbody3{
+    padding-left: 20px;
+}
+#jane1{
+    padding-left: 20px;
+    color: black;
+}
+#john{
+    padding-left: 20px;
+}
+
+

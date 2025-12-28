@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <main class="container-fluid">
+        <section class="row">
+            <aside class="col-md-2">
+                <section>
+                    <a id="w3" class="w3-bar-item w3-button w3-border-bottom p-3" href="#">W3SCHOOLS.COM</a>
+                    <!-- Button trigger modal -->
+                    <button id="new-m" type="button" class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#exampleModal">
+                        New Messsage <i id="i" class="w3-padding fa fa-pencil"></i>
+                    </button>
+                </section>
+                <section>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button id="inbox3" class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    <i id="logo-i" class="fa fa-inbox w3-margin-right"></i> Inbox (3)
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <div id="Borge">
+                                        <img id="div1" src="images/avatar3.png" alt="#">
+                                        <a href="1" id="person1" onclick="getMail(0)">Borge Refsnes<h6 id="h6"
+                                                class="fs-5">subject:remember me </h6>
+                                            <p id="ppearson1">hello,i just wantes to let you know that i'll be home
+                                                at...
+                                            </p>
+                                        </a>
+
+                                    </div>
+                                    <div id="Jane">
+                                        <img id="div2" src="images/avatar5.png" alt="#">
+                                        <a href="2" id="person2" onclick="getMail(1)">Jane Doe <p id="jane1">Lorem ipsum
+                                                dolor sit, amet consectetur adipisicing elit...</p> </a>
+                                    </div>
+                                    <div>
+                                        <img id="div3" src="images/avatar2.png" alt="#">
+                                        <a href="3" id="person3" onclick="getMail(2)">John Doe <p id="john">welcome!</p> </a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+                <section id="sent1">
+                    <i id="i-1" class="fa fa-paper-plane w3-margin-right"></i>sent
+                </section>
+                <section id="sent2">
+                    <i id="i-2" class="fa fa-hourglass-end w3-margin-right"></i>Drafts
+                </section>
+                <section id="sent3">
+                    <i id="i-3" class="fa fa-trash w3-margin-right"></i>Trash
+                </section>
+            </aside>
+            <link rel="stylesheet" href="1"><article class="col-md-8">
+                <img class="p-3" id="pic" alt="" width="28%">
+                <p>
+                <h5 id="subject">Subject: Remember Me</h5>
+                <i id="icon" class="fa fa-clock-o"></i><span id="sep"> From Borge Refsnes, Sep 27, 2015.</span>
+                </p>
+                <div id="btns">
+                    <a id="Reply" href="#"> Reply</a><i id="icon1" class="w3-margin-left fa fa-mail-reply"></i>
+                    <a id="Forward" href="#"> Forward</a><i id="icon2" class="w3-margin-left fa fa-arrow-right"></i>
+                </div>
+                <p id="mailbody1">
+                    Hello, i just wanted to let you know that i'll be home at lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur
+                    sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+                    consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                    enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                    consequat.
+                </p>
+                <p id="mailbody2">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                    aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                    officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+
+        </section>
+    </main>
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div id="mail2" class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Send Mail</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <label class="form-label">To</label>
+                    <input class="form-control" type="email">
+                </div>
+                <div class="modal-body">
+                    <label class="form-label">From</label>
+                    <input type="email" class="form-control">
+                </div>
+                <div class="modal-body">
+                    <label class="form-label">Subject</label>
+                    <input type="text" class="form-control">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button id="save1" type="button" class="btn btn-primary">Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script>
+        const mails = [
+            {
+                pic: "images/avatar3.png",
+                name: "Borge Refsnes",
+                date: "Sep 27, 2015",
+                subject: "Remember Me",
+                mailbody: "Hello, i just wanted to let you know that i'll be home at lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+            },
+            {
+                pic: "images/avatar5.png",
+                name: "Jane Doe",
+                date: "Sep 25, 2015",
+                subject: "None",
+                mailbody: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+            },
+            {
+                pic: "images/avatar2.png",
+                name: "John Doe",
+                date: "Sep 23, 2015",
+                subject: "None",
+                mailbody: "Welcome."
+
+
+            }
+        ];
+        const mailpic = document.getElementById("pic");
+        const mailfrom = document.getElementById("from");
+        const person1 = document.getElementById("person1");
+        const person2 = document.getElementById("person2");
+        const person3 = document.getElementById("person3");
+        function getMail(i) {
+            mailpic.src = mails[i].pic;
+            mailfrom.innerHTML = mails[i].name;
+
+        }
+        getMail(0);
+        person1.innerHTML = mails[0].name;
+        person2.innerHTML = mails[1].name;
+        person3.innerHTML = mails[2].name;
+
+    </script>
+
+</body>
+
+</html>
